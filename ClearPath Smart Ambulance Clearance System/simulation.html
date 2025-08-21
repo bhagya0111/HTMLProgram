@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ClearPath — Simulation</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">🚦</span>
+      <span class="logo-text">ClearPath</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="simulation.html" class="active">Simulation</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section-tight">
+      <h1>Traffic Preemption Simulation</h1>
+      <p>CSS-only demo: an ambulance approaches an intersection; lights pre-empt to green on the corridor.</p>
+    </section>
+
+    <section class="sim-grid">
+      <div class="intersection">
+        <div class="signal north"></div>
+        <div class="signal south"></div>
+        <div class="signal east"></div>
+        <div class="signal west"></div>
+
+        <div class="car-flow horizontal"></div>
+        <div class="car-flow vertical"></div>
+
+        <div class="amb-route">
+          <div class="ambulance small"></div>
+        </div>
+      </div>
+
+      <aside class="sim-legend card">
+        <h3>Legend</h3>
+        <ul>
+          <li><span class="dot green"></span> Green (preempted)</li>
+          <li><span class="dot red"></span> Red</li>
+          <li><span class="dot amber"></span> Amber</li>
+        </ul>
+        <h4>States</h4>
+        <ol>
+          <li>Normal: signals cycle.</li>
+          <li>Ambulance detected on West→East.</li>
+          <li>Horizontal turns GREEN, vertical holds RED.</li>
+        </ol>
+        <a class="btn" href="dashboard.html">Open Dashboard</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 ClearPath — Simulation</p>
+  </footer>
+</body>
+</html>

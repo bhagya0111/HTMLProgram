@@ -1,0 +1,23 @@
+.model-f{
+    font-size: 20px;
+    font-weight: bold;
+
+}
+.html-css{
+    font-weight: lighter;
+}
+.click-link{
+    text-decoration: underline;
+    color: green;
+   cursor: pointer;
+}
+.click-link:hover{
+    text-decoration: dotted;
+    color: brown;
+    cursor: pointer;
+}
+.click-link:active{
+    color:blue;
+    cursor : pointer;
+    text-decoration: underline;
+}

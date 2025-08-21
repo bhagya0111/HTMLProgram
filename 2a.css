@@ -1,0 +1,50 @@
+.Addtocart-button{
+        background-color: yellow;
+        border: none;
+      
+        color: black;
+        border-radius: 6px;
+        width: 150px;
+        height: 80px;
+        cursor: pointer;
+        transform: box-shodaw 1s;
+        margin-left: 30px;
+        margin-left: 30px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+     
+
+    }
+    .Addtocart-button:hover{
+    background-color: green;
+    box-shadow: 1px 1px 1px black;
+    }
+    .BuyNow-button{
+        background-color:mediumorchid;
+        border: none;
+        color: black;
+        border-radius: 6px;
+        width: 150px;
+        height:80px;
+      
+        cursor: pointer;
+        margin-left: 30px;
+        margin-right: 30px;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        
+transition:box-shadow 1s;
+    }
+    .BuyNow-button:hover{
+      
+        box-shadow: 1px 1px 1px black;
+    }
+    .BuyNow-button:active{
+        background-color: brown;
+        opacity: 0.15s;
+    }
+    a:hover{
+    color: rgb(186, 186, 221);
+        opacity: 0.15s;
+        text-shadow:1px 1px 1px black;
+    }

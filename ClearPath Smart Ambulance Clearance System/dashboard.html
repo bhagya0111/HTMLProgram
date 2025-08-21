@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ClearPath — Dashboard</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-mark">📊</span>
+      <span class="logo-text">ClearPath</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="simulation.html">Simulation</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section-tight">
+      <h1>Operations Dashboard (Mock)</h1>
+      <p>Static dashboard showcasing typical widgets in an emergency-clearance control room.</p>
+    </section>
+
+    <section class="grid-3">
+      <article class="card stat">
+        <h3>Active Ambulances</h3>
+        <p class="big">7</p>
+        <p class="muted">City-wide</p>
+      </article>
+
+      <article class="card stat">
+        <h3>Avg. Response Time</h3>
+        <p class="big">6m 42s</p>
+        <p class="muted">Last 24 hours</p>
+      </article>
+
+      <article class="card stat">
+        <h3>Signals Preempted</h3>
+        <p class="big">56</p>
+        <p class="muted">Today</p>
+      </article>
+    </section>
+
+    <section class="map-panel card">
+      <div class="map-header">
+        <h3>City Map (Mock)</h3>
+        <div class="badges">
+          <span class="badge live">LIVE</span>
+          <span class="badge ok">Stable</span>
+        </div>
+      </div>
+      <div class="mock-map">
+        <div class="route"></div>
+        <div class="pin a"></div>
+        <div class="pin b"></div>
+        <div class="pin c"></div>
+        <div class="ambulance marker"></div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <article class="card list">
+        <h3>Trips in Progress</h3>
+        <ul class="striped">
+          <li><strong>AMB-102</strong> • City Hospital → Green Park • ETA 04:12</li>
+          <li><strong>AMB-214</strong> • Metro Mall → St. Mary’s • ETA 07:25</li>
+          <li><strong>AMB-330</strong> • North Hub → Apollo • ETA 09:01</li>
+          <li><strong>AMB-517</strong> • East Point → Fortis • ETA 02:55</li>
+        </ul>
+      </article>
+
+      <article class="card alert">
+        <h3>System Alert</h3>
+        <p class="banner">AMBULANCE APPROACHING — CLEAR LANE</p>
+        <p class="muted">Broadcast to devices within 500m radius.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 ClearPath — Dashboard</p>
+  </footer>
+</body>
+</html>

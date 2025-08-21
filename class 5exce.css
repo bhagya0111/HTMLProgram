@@ -1,0 +1,94 @@
+.video-description{
+    font-style:normal;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.par-des{
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 20px;
+font-style: normal;
+margin-top: 30px;
+margin-bottom: 0px;
+}
+.ends-tues{
+    color: brown;
+    margin-top: 0px;
+    font-size: 16px;
+}
+.html-css{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    margin-bottom: 0px;
+}
+.beg-pro{
+    color: grey;
+    margin-top: 0px;
+}
+.get-star{
+    background-color: green;
+    color: white;
+   
+   border: none;
+   border-radius: 10px;
+  cursor: pointer;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.shop-bus{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+  font-size: 20px;
+  margin-bottom: 10px;
+    
+}
+.see-app{
+   color: gray;
+   margin-top: 10px;
+}
+.lea-mor{
+  color: blue;
+  text-decoration: underline; 
+  cursor: pointer;
+}
+.lea-mor:hover{
+    color: red;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.ne-w{
+    font-size: 10px;
+    margin-bottom: 2px;
+    color: red;
+    margin-bottom: 0px;
+    margin-top: 30px;
+   
+}
+.mac-pro{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.sup-pro{
+    margin-top:0px ;
+    margin-bottom: 0px;
+    font-size: 20px;
+}
+.from-to{
+   
+    font-size: 8px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 10px;
+}
+.buy-button{
+background-color:blue;
+border: none;
+border-radius: 10px;
+color: white;
+padding-top: 6px;
+padding-bottom: 6px;
+padding-right: 10px;
+padding-left:10px;
+}
