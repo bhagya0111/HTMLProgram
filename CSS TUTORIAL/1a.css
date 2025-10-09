@@ -1,0 +1,50 @@
+body{
+    background-color: black;
+}
+p{
+   color: greenyellow;
+   /* background-color:gray;  */
+}
+button{
+    height: 40px;
+    width: 90px;
+    background-color: white;
+    color: black;
+    /* cursor: pointer; */
+    text-align: center;
+}
+button:active{
+    color:purple;
+    height: 40px;
+    width: 90px;
+    background-color:greenyellow;
+}
+
+
+#Priyanka{
+    background-color:black;
+}
+#my{
+    color: aqua;
+}
+#be{
+    color: rgb(214, 158, 195);
+}
+#box{
+    /* background-color:burlywood; */
+    color: red;
+}
+
+.myclass{
+    color: cornflowerblue;
+}
+#bhagya{
+    text-align: center;
+    color: greenyellow;
+}
+#lorem{
+    text-align: center;
+    /* text-decoration:underline; */
+    color: rgb(134, 221, 221);
+    font-weight: bold;
+}
